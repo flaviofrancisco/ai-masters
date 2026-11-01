@@ -1,4 +1,4 @@
-# Security
+ Security
 .env
 
 # Environment variables
@@ -264,3 +264,11 @@ __marimo__/
 .idea/vcs.xml
 # Ignore MNIST dataset files
 **/demos/data/MNIST/raw/*
+/01-generative-ai/module-10/exercises/data/FashionMNIST/raw/t10k-labels-idx1-ubyte
+/01-generative-ai/module-10/exercises/data/FashionMNIST/raw/t10k-images-idx3-ubyte
+/01-generative-ai/module-10/exercises/data/FashionMNIST/raw/train-labels-idx1-ubyte.gz
+/01-generative-ai/module-10/exercises/data/FashionMNIST/raw/t10k-images-idx3-ubyte.gz
+/01-generative-ai/module-10/exercises/data/FashionMNIST/raw/t10k-labels-idx1-ubyte.gz
+/01-generative-ai/module-10/exercises/data/FashionMNIST/raw/train-images-idx3-ubyte
+/01-generative-ai/module-10/exercises/data/FashionMNIST/raw/train-images-idx3-ubyte.gz
+/01-generative-ai/module-10/exercises/data/FashionMNIST/raw/train-labels-idx1-ubyte
