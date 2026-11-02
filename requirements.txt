@@ -6,3 +6,8 @@ matplotlib
 jupyter
 pandas
 pandas-stubs
+openai
+python-dotenv
+datasets
+peft
+trl
