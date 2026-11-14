@@ -1,5 +1,6 @@
 torch
 torchvision
+opencv-python
 transformers
 numpy
 matplotlib
