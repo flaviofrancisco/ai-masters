@@ -14,3 +14,7 @@ peft
 trl
 pydantic
 pydantic-ai
+hydra-core
+omegaconf
+yolo @ git+https://github.com/MultimediaTechLab/YOLO.git
+supervision<0.28  # sv.ByteTrack removed in 0.30+
