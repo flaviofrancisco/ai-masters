@@ -68,6 +68,18 @@ If you installed JupyterLab, launch it with:
 jupyter lab
 ```
 
+## Notebooks
+
+| Notebook | Description |
+|----------|-------------|
+| [`pytorch/sample_pytorch.ipynb`](pytorch/sample_pytorch.ipynb) | Beginner introduction to PyTorch: tensors, the sigmoid activation, a single neuron, a two-layer forward pass built by hand, and converting between PyTorch tensors and NumPy arrays. Includes explanations, formulas and commented code. |
+
+The PyTorch notebook needs PyTorch and NumPy installed in the active environment:
+
+```bash
+python -m pip install torch numpy
+```
+
 ## Using the environment
 
 Activate the environment whenever you work on the labs:
